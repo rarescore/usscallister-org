@@ -15,6 +15,20 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    id: "mrmartin",
+    name: "Mr. Martin",
+    short: "Mr. Martin",
+    cat: "CPG",
+    year: "2026",
+    href: "https://mrmartin.com",
+    host: "mrmartin.com",
+    image: "/sites/mrmartin.jpg?v=2",
+    detail: "/sites/mrmartin-detail.jpg?v=1",
+    note: "A premium DTC site for jumbo in-shell sunflower seeds.",
+    tint: "#fff5e0",
+    letter: "M",
+  },
+  {
     id: "canby",
     name: "Canby Community Clinic",
     short: "Canby Clinic",
@@ -97,20 +111,6 @@ export const PROJECTS: Project[] = [
     note: "A direct plumbing site, built to be called.",
     tint: "#f3e8e6",
     letter: "X",
-  },
-  {
-    id: "mrmartin",
-    name: "Mr. Martin",
-    short: "Mr. Martin",
-    cat: "CPG",
-    year: "2026",
-    href: "https://mrmartin.com",
-    host: "mrmartin.com",
-    image: "/sites/mrmartin.jpg?v=1",
-    detail: "/sites/mrmartin-detail.jpg?v=1",
-    note: "A premium DTC site for jumbo in-shell sunflower seeds.",
-    tint: "#fff5e0",
-    letter: "M",
   },
 ];
 
