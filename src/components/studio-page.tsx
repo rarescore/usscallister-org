@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from "react";
 import { FlowTrack } from "@/components/flow-track";
 import { StudioFooter } from "@/components/studio-footer";
+import { StudioIndex } from "@/components/studio-index";
 import { installAudio, playNav, playOpen, setSoundEnabled } from "@/lib/hover-sound";
 import { getLenis } from "@/lib/use-lenis";
 import { sendStudioNote } from "@/lib/send-note";
@@ -154,7 +155,7 @@ export function StudioPage() {
           {menuOpen ? "Close" : "Menu"}
         </button>
         <div className="panel-top">
-          <h1 className="name">USSCALLISTER</h1>
+          <p className="name">USSCALLISTER</p>
         </div>
         <nav className="nav" aria-label="Studio">
           <a href="#home" onPointerEnter={playNav} onClick={() => { setMenuOpen(false); go("home"); }}>
@@ -286,6 +287,7 @@ export function StudioPage() {
         </form>
 
       <FlowTrack formNote={formNote} onSubmit={onSubmit} />
+      <StudioIndex />
       <StudioFooter />
     </main>
   );

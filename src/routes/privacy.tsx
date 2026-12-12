@@ -1,30 +1,16 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FolioBar } from "@/components/article";
-import { pageCanonicalHead } from "@/lib/site-seo";
+import { FolioFoot } from "@/components/service-view";
+import { simplePageHead } from "@/lib/site-seo";
 
 export const Route = createFileRoute("/privacy")({
-  head: () => ({
-    ...pageCanonicalHead("/privacy"),
-    meta: [
-      { title: "Privacy policy | USSCALLISTER" },
-      {
-        name: "description",
-        content:
-          "Privacy policy for USSCALLISTER LLC. What we collect from project inquiries, calls, and the newsletter, how we use it, and how to ask us to delete it.",
-      },
-      {
-        name: "keywords",
-        content: "USSCALLISTER privacy policy, Los Angeles studio, project inquiry, newsletter",
-      },
-      { name: "robots", content: "index, follow" },
-      { property: "og:title", content: "Privacy policy | USSCALLISTER" },
-      {
-        property: "og:description",
-        content: "How USSCALLISTER handles inquiries, calls, and newsletter signups.",
-      },
-      { property: "og:type", content: "website" },
-    ],
-  }),
+  head: () =>
+    simplePageHead(
+      "/privacy",
+      "Privacy Policy | USSCALLISTER Los Angeles Web Design",
+      "Privacy policy for USSCALLISTER LLC. What we collect from project inquiries, calls, and the newsletter, how we use it, and how to ask us to delete it.",
+      "Privacy",
+    ),
   component: PrivacyPage,
 });
 
@@ -68,6 +54,7 @@ function PrivacyPage() {
           </p>
         </div>
       </article>
+      <FolioFoot />
     </main>
   );
 }

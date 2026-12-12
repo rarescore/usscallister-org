@@ -45,7 +45,7 @@ export const journal: JournalEntry[] = [
   {
     "slug": "why-websites-look-expensive",
     "title": "Why Some Websites Look Expensive: A Practical Design Audit",
-    "seoTitle": "Why Websites Look Expensive | USSCALLISTER",
+    "seoTitle": "What Makes a Website Look Expensive | USSCALLISTER",
     "description": "Learn how typography, spacing, photography, layout, and responsive details make a website feel premium—and what to fix before adding animation.",
     "date": "2026",
     "standfirst": "A website feels premium when its typography, spacing, images, and interface details follow a consistent direction. The effect comes from decisions that hold together across the whole site. Before commissioning more animation, check whether those basic decisions survive on a phone and on an internal page.",
@@ -68,13 +68,13 @@ export const journal: JournalEntry[] = [
       { "type": "h2", "text": "Give photography a consistent job" },
       { "type": "p", "text": "Choose images for the section they support. A service page needs evidence of the work, a team page needs truthful people, and an editorial article can use an illustrative image. Mix wide, medium, and close views deliberately. Keep crop positions consistent across breakpoints so faces and important objects remain visible. A large image file will still look weak if the subject is poorly lit or the crop removes the point of the photograph." },
       { "type": "h2", "text": "Check the details visitors actually touch" },
-      { "type": "p", "text": "Open navigation with a keyboard, tap a form on a phone, read an error message, and visit a page with a long heading. Check button padding, focus visibility, image proportions, and line length. These states expose whether the visual system was finished or only the opening screen was polished. For implementation decisions, use the [platform comparison](/journal/custom-vs-webflow-wordpress-templates)." }
+      { "type": "p", "text": "Open navigation with a keyboard, tap a form on a phone, read an error message, and visit a page with a long heading. Check button padding, focus visibility, image proportions, and line length. These states expose whether the visual system was finished or only the opening screen was polished. For how a build is planned and priced, see [Los Angeles web design](/web-design-los-angeles) and the [website cost note](/journal/what-makes-a-50000-website-worth-it)." }
     ],
     "primaryKeyword": "premium website design medical practice",
     "searchIntent": "Informational",
     "category": "Design and experience",
     "author": "USSCALLISTER",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "relatedSlugs": ["psychology-of-memorable-websites", "what-makes-a-50000-website-worth-it", "web-design-for-roofing-contractors-los-angeles"],
     "imageWidth": 1536,
     "imageHeight": 1024,
@@ -187,7 +187,7 @@ export const journal: JournalEntry[] = [
   {
     "slug": "web-design-for-airbnb-cleaning-los-angeles",
     "title": "Cleaning Service Website Design: Booking Calendars, Pricing Transparency, and the Extreme Quality Clean Build",
-    "seoTitle": "Cleaning Service Website Design | USSCALLISTER",
+    "seoTitle": "Cleaning Company Website Design Guide | USSCALLISTER",
     "description": "How short-term rental cleaning sites convert guests into booked turnovers — calendars, pricing, galleries, and the Extreme Quality Clean build.",
     "date": "2026-11-07",
     "standfirst": "Airbnb hosts and property managers search for cleaners the way they search for anything else: fast, on mobile, comparing three options at once. Your site either makes booking the obvious choice or it does not.",
@@ -213,7 +213,7 @@ export const journal: JournalEntry[] = [
     "searchIntent": "Commercial investigation",
     "category": "Home services",
     "author": "USSCALLISTER",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "relatedSlugs": ["web-design-for-roofing-contractors-los-angeles", "web-design-for-plumbing-contractors-san-fernando-valley", "what-makes-a-50000-website-worth-it"],
     "imageWidth": 1536,
     "imageHeight": 1024,

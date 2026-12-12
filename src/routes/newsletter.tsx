@@ -1,29 +1,18 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { FolioBar } from "@/components/article";
-import { pageCanonicalHead } from "@/lib/site-seo";
+import { FolioFoot } from "@/components/service-view";
+import { simplePageHead } from "@/lib/site-seo";
 import { sendStudioNote } from "@/lib/send-note";
 
 export const Route = createFileRoute("/newsletter")({
-  head: () => ({
-    ...pageCanonicalHead("/newsletter"),
-    meta: [
-      { title: "Newsletter | USSCALLISTER" },
-      {
-        name: "description",
-        content:
-          "Sign up for the USSCALLISTER newsletter. Occasional notes on design, development, and new studio projects in Los Angeles.",
-      },
-      { name: "keywords", content: "USSCALLISTER newsletter, Los Angeles design studio, web design notes" },
-      { name: "robots", content: "index, follow" },
-      { property: "og:title", content: "Newsletter | USSCALLISTER" },
-      {
-        property: "og:description",
-        content: "Occasional notes from USSCALLISTER on design, development, and new projects.",
-      },
-      { property: "og:type", content: "website" },
-    ],
-  }),
+  head: () =>
+    simplePageHead(
+      "/newsletter",
+      "Newsletter: New Work and Studio Notes | USSCALLISTER",
+      "Sign up for the USSCALLISTER newsletter: occasional notes on website design, development, and search, plus new studio projects from Los Angeles.",
+      "Newsletter",
+    ),
   component: NewsletterPage,
 });
 
@@ -68,6 +57,7 @@ function NewsletterPage() {
           <p className="form-note">{note}</p>
         </div>
       </article>
+      <FolioFoot />
     </main>
   );
 }

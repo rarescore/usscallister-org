@@ -1,16 +1,9 @@
 import { useEffect, useId, useState, type FormEvent } from "react";
 import { sendStudioNote } from "@/lib/send-note";
-import { TEXT_US } from "@/lib/text-us";
+import { SiteLinks } from "@/components/service-view";
 
 const HIDE_KEY = "uss-news-hide";
 const START_KEY = "uss-news-start";
-
-const LINKS = [
-  { href: "/#home", label: "Home" },
-  { href: "/projects", label: "Projects" },
-  { href: "/journal", label: "Journal" },
-  { href: "/#contact", label: "Contact" },
-];
 
 function useNewsSignup() {
   const [note, setNote] = useState("");
@@ -128,41 +121,10 @@ export function StudioFooter() {
         <div className="site-foot-inner">
           <div className="site-foot-top">
             <p className="site-foot-mark">USSCALLISTER</p>
-            <p className="site-foot-line">An independent studio in Los Angeles. Design, development, branding, and film.</p>
+            <p className="site-foot-line">An independent web design studio in Los Angeles. Design, development, branding, and film.</p>
           </div>
 
-          <div className="site-foot-grid">
-            <nav aria-label="Footer">
-              <p>Visit</p>
-              <ul>
-                {LINKS.map((link) => (
-                  <li key={link.label}>
-                    <a href={link.href}>{link.label}</a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-            <div>
-              <p>Studio</p>
-              <ul>
-                <li>
-                  <a href="mailto:usscallisterllc@gmail.com">usscallisterllc@gmail.com</a>
-                </li>
-                <li>
-                  <a className="text-us" href={TEXT_US}>
-                    Text us
-                  </a>
-                </li>
-                <li>Los Angeles</li>
-              </ul>
-            </div>
-            <div>
-              <p>Hours</p>
-              <ul>
-                <li>Taking new work</li>
-              </ul>
-            </div>
-          </div>
+          <SiteLinks />
 
           <div className="site-foot-news">
             <div>
@@ -177,6 +139,7 @@ export function StudioFooter() {
             <nav aria-label="Legal">
               <a href="/privacy">Privacy</a>
               <a href="/terms">Terms</a>
+              <a href="/newsletter">Newsletter</a>
             </nav>
           </div>
         </div>

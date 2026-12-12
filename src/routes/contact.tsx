@@ -2,30 +2,19 @@ import { createFileRoute } from '@tanstack/react-router'
 import { TEXT_US } from "@/lib/text-us";
 import { useState, type FormEvent } from "react";
 import { FolioBar } from "@/components/article";
-import { pageCanonicalHead } from "@/lib/site-seo";
+import { FolioFoot } from "@/components/service-view";
+import { simplePageHead } from "@/lib/site-seo";
 import { sendStudioNote } from "@/lib/send-note";
 import { useParallax } from "@/lib/parallax";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    ...pageCanonicalHead("/contact"),
-    meta: [
-      { title: "Contact | USSCALLISTER" },
-      {
-        name: "description",
-        content:
-          "Start a project with USSCALLISTER, an independent creative studio in Los Angeles. Websites, branding, development, and film.",
-      },
-      { name: "keywords", content: "USSCALLISTER contact, Los Angeles design studio, start a project" },
-      { name: "robots", content: "index, follow" },
-      { property: "og:title", content: "Contact | USSCALLISTER" },
-      {
-        property: "og:description",
-        content: "Tell us about your project. USSCALLISTER builds websites, branding, and film in Los Angeles.",
-      },
-      { property: "og:type", content: "website" },
-    ],
-  }),
+  head: () =>
+    simplePageHead(
+      "/contact",
+      "Contact | Start a Web Design Project | USSCALLISTER",
+      "Start a website project with USSCALLISTER, an independent web design studio in Los Angeles. Send a brief for a new site, a rebuild, branding, or film work.",
+      "Contact",
+    ),
   component: ContactPage,
 });
 
@@ -97,6 +86,7 @@ function ContactPage() {
           </p>
         </div>
       </article>
+      <FolioFoot />
     </main>
   );
 }

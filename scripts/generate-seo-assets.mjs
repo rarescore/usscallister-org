@@ -27,11 +27,13 @@ export function indexablePaths() {
     "/projects",
     "/journal",
     "/contact",
-    "/info",
     "/privacy",
     "/terms",
     "/newsletter",
     "/web-design-los-angeles",
+    "/web-design-san-fernando-valley",
+    "/web-design-general-contractors",
+    "/web-design-ecommerce-brands",
     "/web-design-medical-clinics",
     "/web-design-plumbing-contractors",
     "/web-design-roofing-contractors",
@@ -50,7 +52,7 @@ export function buildSitemapXml(paths = indexablePaths()) {
   const urls = paths
     .map((path) => {
       const loc = path === "/" ? `${origin}/` : `${origin}${path}`;
-      return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>2026-11-10</lastmod>\n  </url>`;
+      return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>2026-12-11</lastmod>\n  </url>`;
     })
     .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;

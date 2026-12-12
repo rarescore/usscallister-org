@@ -216,7 +216,7 @@
   visibility: hidden;
   pointer-events: none;
 }
-.distort-hero .x-hero h1 {
+.distort-hero .x-hero .x-hero-art {
   font: clamp(92px, 12vw, 220px) / 0.8 Archivo, sans-serif;
   letter-spacing: -0.07em;
   margin: 0;

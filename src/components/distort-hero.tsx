@@ -262,14 +262,14 @@ export function DistortHero() {
           <div className="x-film-shade" />
         </div>
         <div className="x-hero-title">
-          <h1>
+          <p className="x-hero-art">
             <span className="bend-line">
               <BendWords text="MAKE IT" />
             </span>
             <span className="bend-line x-outline">
               <BendWords text="UNREAL." />
             </span>
-          </h1>
+          </p>
         </div>
         <p className="x-build">We build websites.</p>
         <div className="x-hero-bottom">

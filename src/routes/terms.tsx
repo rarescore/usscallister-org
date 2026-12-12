@@ -1,30 +1,16 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FolioBar } from "@/components/article";
-import { pageCanonicalHead } from "@/lib/site-seo";
+import { FolioFoot } from "@/components/service-view";
+import { simplePageHead } from "@/lib/site-seo";
 
 export const Route = createFileRoute("/terms")({
-  head: () => ({
-    ...pageCanonicalHead("/terms"),
-    meta: [
-      { title: "Terms and conditions | USSCALLISTER" },
-      {
-        name: "description",
-        content:
-          "Terms and conditions for USSCALLISTER LLC. How a project starts, what this site is, and what a page here does not promise.",
-      },
-      {
-        name: "keywords",
-        content: "USSCALLISTER terms and conditions, studio engagement, Los Angeles web design",
-      },
-      { name: "robots", content: "index, follow" },
-      { property: "og:title", content: "Terms and conditions | USSCALLISTER" },
-      {
-        property: "og:description",
-        content: "How an engagement with USSCALLISTER starts, and what this site does not promise.",
-      },
-      { property: "og:type", content: "website" },
-    ],
-  }),
+  head: () =>
+    simplePageHead(
+      "/terms",
+      "Terms and Conditions | USSCALLISTER Web Design Studio",
+      "Terms for the USSCALLISTER website: how a web design project starts, how inquiries are handled, acceptable use, and what this site does not promise.",
+      "Terms",
+    ),
   component: TermsPage,
 });
 
@@ -79,6 +65,7 @@ function TermsPage() {
           </p>
         </div>
       </article>
+      <FolioFoot />
     </main>
   );
 }

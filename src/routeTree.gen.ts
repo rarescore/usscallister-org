@@ -17,10 +17,13 @@ import { Route as NewsletterRouteImport } from './routes/newsletter'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as WebDesignAirbnbCleaningRouteImport } from './routes/web-design-airbnb-cleaning'
+import { Route as WebDesignEcommerceBrandsRouteImport } from './routes/web-design-ecommerce-brands'
+import { Route as WebDesignGeneralContractorsRouteImport } from './routes/web-design-general-contractors'
 import { Route as WebDesignLosAngelesRouteImport } from './routes/web-design-los-angeles'
 import { Route as WebDesignMedicalClinicsRouteImport } from './routes/web-design-medical-clinics'
 import { Route as WebDesignPlumbingContractorsRouteImport } from './routes/web-design-plumbing-contractors'
 import { Route as WebDesignRoofingContractorsRouteImport } from './routes/web-design-roofing-contractors'
+import { Route as WebDesignSanFernandoValleyRouteImport } from './routes/web-design-san-fernando-valley'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as JournalIndexRouteImport } from './routes/journal/index'
@@ -68,6 +71,18 @@ const WebDesignAirbnbCleaningRoute = WebDesignAirbnbCleaningRouteImport.update({
   path: '/web-design-airbnb-cleaning',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WebDesignEcommerceBrandsRoute =
+  WebDesignEcommerceBrandsRouteImport.update({
+    id: '/web-design-ecommerce-brands',
+    path: '/web-design-ecommerce-brands',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WebDesignGeneralContractorsRoute =
+  WebDesignGeneralContractorsRouteImport.update({
+    id: '/web-design-general-contractors',
+    path: '/web-design-general-contractors',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const WebDesignLosAngelesRoute = WebDesignLosAngelesRouteImport.update({
   id: '/web-design-los-angeles',
   path: '/web-design-los-angeles',
@@ -88,6 +103,12 @@ const WebDesignRoofingContractorsRoute =
   WebDesignRoofingContractorsRouteImport.update({
     id: '/web-design-roofing-contractors',
     path: '/web-design-roofing-contractors',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WebDesignSanFernandoValleyRoute =
+  WebDesignSanFernandoValleyRouteImport.update({
+    id: '/web-design-san-fernando-valley',
+    path: '/web-design-san-fernando-valley',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
@@ -130,10 +151,13 @@ export interface FileRoutesByFullPath {
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/web-design-airbnb-cleaning': typeof WebDesignAirbnbCleaningRoute
+  '/web-design-ecommerce-brands': typeof WebDesignEcommerceBrandsRoute
+  '/web-design-general-contractors': typeof WebDesignGeneralContractorsRoute
   '/web-design-los-angeles': typeof WebDesignLosAngelesRoute
   '/web-design-medical-clinics': typeof WebDesignMedicalClinicsRoute
   '/web-design-plumbing-contractors': typeof WebDesignPlumbingContractorsRoute
   '/web-design-roofing-contractors': typeof WebDesignRoofingContractorsRoute
+  '/web-design-san-fernando-valley': typeof WebDesignSanFernandoValleyRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/projects/$id': typeof ProjectsIdRoute
@@ -150,10 +174,13 @@ export interface FileRoutesByTo {
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/web-design-airbnb-cleaning': typeof WebDesignAirbnbCleaningRoute
+  '/web-design-ecommerce-brands': typeof WebDesignEcommerceBrandsRoute
+  '/web-design-general-contractors': typeof WebDesignGeneralContractorsRoute
   '/web-design-los-angeles': typeof WebDesignLosAngelesRoute
   '/web-design-medical-clinics': typeof WebDesignMedicalClinicsRoute
   '/web-design-plumbing-contractors': typeof WebDesignPlumbingContractorsRoute
   '/web-design-roofing-contractors': typeof WebDesignRoofingContractorsRoute
+  '/web-design-san-fernando-valley': typeof WebDesignSanFernandoValleyRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/projects/$id': typeof ProjectsIdRoute
@@ -171,10 +198,13 @@ export interface FileRoutesById {
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/web-design-airbnb-cleaning': typeof WebDesignAirbnbCleaningRoute
+  '/web-design-ecommerce-brands': typeof WebDesignEcommerceBrandsRoute
+  '/web-design-general-contractors': typeof WebDesignGeneralContractorsRoute
   '/web-design-los-angeles': typeof WebDesignLosAngelesRoute
   '/web-design-medical-clinics': typeof WebDesignMedicalClinicsRoute
   '/web-design-plumbing-contractors': typeof WebDesignPlumbingContractorsRoute
   '/web-design-roofing-contractors': typeof WebDesignRoofingContractorsRoute
+  '/web-design-san-fernando-valley': typeof WebDesignSanFernandoValleyRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/journal/$slug': typeof JournalSlugRoute
   '/projects/$id': typeof ProjectsIdRoute
@@ -193,10 +223,13 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/terms'
     | '/web-design-airbnb-cleaning'
+    | '/web-design-ecommerce-brands'
+    | '/web-design-general-contractors'
     | '/web-design-los-angeles'
     | '/web-design-medical-clinics'
     | '/web-design-plumbing-contractors'
     | '/web-design-roofing-contractors'
+    | '/web-design-san-fernando-valley'
     | '/blog/$slug'
     | '/journal/$slug'
     | '/projects/$id'
@@ -213,10 +246,13 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/terms'
     | '/web-design-airbnb-cleaning'
+    | '/web-design-ecommerce-brands'
+    | '/web-design-general-contractors'
     | '/web-design-los-angeles'
     | '/web-design-medical-clinics'
     | '/web-design-plumbing-contractors'
     | '/web-design-roofing-contractors'
+    | '/web-design-san-fernando-valley'
     | '/blog/$slug'
     | '/journal/$slug'
     | '/projects/$id'
@@ -233,10 +269,13 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/terms'
     | '/web-design-airbnb-cleaning'
+    | '/web-design-ecommerce-brands'
+    | '/web-design-general-contractors'
     | '/web-design-los-angeles'
     | '/web-design-medical-clinics'
     | '/web-design-plumbing-contractors'
     | '/web-design-roofing-contractors'
+    | '/web-design-san-fernando-valley'
     | '/blog/$slug'
     | '/journal/$slug'
     | '/projects/$id'
@@ -254,10 +293,13 @@ export interface RootRouteChildren {
   PrivacyRoute: typeof PrivacyRoute
   TermsRoute: typeof TermsRoute
   WebDesignAirbnbCleaningRoute: typeof WebDesignAirbnbCleaningRoute
+  WebDesignEcommerceBrandsRoute: typeof WebDesignEcommerceBrandsRoute
+  WebDesignGeneralContractorsRoute: typeof WebDesignGeneralContractorsRoute
   WebDesignLosAngelesRoute: typeof WebDesignLosAngelesRoute
   WebDesignMedicalClinicsRoute: typeof WebDesignMedicalClinicsRoute
   WebDesignPlumbingContractorsRoute: typeof WebDesignPlumbingContractorsRoute
   WebDesignRoofingContractorsRoute: typeof WebDesignRoofingContractorsRoute
+  WebDesignSanFernandoValleyRoute: typeof WebDesignSanFernandoValleyRoute
   BlogSlugRoute: typeof BlogSlugRoute
   JournalSlugRoute: typeof JournalSlugRoute
   ProjectsIdRoute: typeof ProjectsIdRoute
@@ -324,6 +366,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WebDesignAirbnbCleaningRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/web-design-ecommerce-brands': {
+      id: '/web-design-ecommerce-brands'
+      path: '/web-design-ecommerce-brands'
+      fullPath: '/web-design-ecommerce-brands'
+      preLoaderRoute: typeof WebDesignEcommerceBrandsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/web-design-general-contractors': {
+      id: '/web-design-general-contractors'
+      path: '/web-design-general-contractors'
+      fullPath: '/web-design-general-contractors'
+      preLoaderRoute: typeof WebDesignGeneralContractorsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/web-design-los-angeles': {
       id: '/web-design-los-angeles'
       path: '/web-design-los-angeles'
@@ -350,6 +406,13 @@ declare module '@tanstack/react-router' {
       path: '/web-design-roofing-contractors'
       fullPath: '/web-design-roofing-contractors'
       preLoaderRoute: typeof WebDesignRoofingContractorsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/web-design-san-fernando-valley': {
+      id: '/web-design-san-fernando-valley'
+      path: '/web-design-san-fernando-valley'
+      fullPath: '/web-design-san-fernando-valley'
+      preLoaderRoute: typeof WebDesignSanFernandoValleyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/': {
@@ -406,10 +469,13 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyRoute: PrivacyRoute,
   TermsRoute: TermsRoute,
   WebDesignAirbnbCleaningRoute: WebDesignAirbnbCleaningRoute,
+  WebDesignEcommerceBrandsRoute: WebDesignEcommerceBrandsRoute,
+  WebDesignGeneralContractorsRoute: WebDesignGeneralContractorsRoute,
   WebDesignLosAngelesRoute: WebDesignLosAngelesRoute,
   WebDesignMedicalClinicsRoute: WebDesignMedicalClinicsRoute,
   WebDesignPlumbingContractorsRoute: WebDesignPlumbingContractorsRoute,
   WebDesignRoofingContractorsRoute: WebDesignRoofingContractorsRoute,
+  WebDesignSanFernandoValleyRoute: WebDesignSanFernandoValleyRoute,
   BlogSlugRoute: BlogSlugRoute,
   JournalSlugRoute: JournalSlugRoute,
   ProjectsIdRoute: ProjectsIdRoute,

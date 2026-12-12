@@ -12,7 +12,7 @@ function rewrite(href: string) {
   return href;
 }
 
-function Rich({ text }: { text: string }) {
+export function Rich({ text }: { text: string }) {
   const nodes: ReactNode[] = [];
   const pattern = /\[([^\]]+)\]\(([^)]+)\)/g;
   let last = 0;
